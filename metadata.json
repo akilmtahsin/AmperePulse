@@ -1,0 +1,6 @@
+{
+  "name": "AmperePulse",
+  "description": "Live battery charging current & power monitor with Jetpack Glance homescreen widget",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

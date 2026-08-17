@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AmperePulse</string>
+    <string name="widget_name">AmperePulse Battery Widget</string>
+    <string name="widget_description">Live battery current, voltage, temperature and charge rate widget.</string>
+</resources>
